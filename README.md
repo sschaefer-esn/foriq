@@ -88,6 +88,8 @@ pick up the firmware of your build on their next sync – after a firmware chang
 
 Server: a Mac with Apple Silicon.
 
+3D-printable enclosure with magnet mount: [hardware/enclosure](hardware/enclosure/).
+
 ## Install
 
 One line in the Terminal installs or updates Foriq from the newest

@@ -6,6 +6,10 @@ Firmware versions follow `firmware-cpp/VERSION`.
 
 ## [Unreleased]
 
+### Added
+
+- 3D-printable enclosure (case and lid) for the M5Stick S3 in `hardware/enclosure/`.
+
 ## [0.2.1] – 2026-11-19
 
 ### Fixed
